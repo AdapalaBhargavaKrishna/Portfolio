@@ -209,7 +209,7 @@ export default function About() {
         >
           <div className="stat-card flex-1 flex items-center gap-5 px-6 py-6 md:px-10 md:py-8 border-b md:border-b-0 md:border-r border-border">
             <span className="font-serif text-[2.25rem] md:text-[3rem] leading-none text-charcoal tracking-tighter shrink-0">
-              <span className="stat-counter" data-value="500">0</span><span className="text-accent">+</span>
+              <span className="stat-counter" data-value="600">0</span><span className="text-accent">+</span>
             </span>
             <span className="font-sans text-xs md:text-sm uppercase tracking-widest font-bold text-charcoal-muted leading-snug">
               LeetCode Problems Solved
