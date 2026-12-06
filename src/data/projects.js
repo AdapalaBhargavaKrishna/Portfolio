@@ -2,8 +2,8 @@ export const projectData = [
   {
   "title": "ElevateAI",
   "subtitle": "AI Career Readiness and Job Matching",
-  "description": "Built a career platform that helps job seekers improve their resumes, practice interviews, and find roles that match their skills. LangGraph workflows power resume and ATS feedback, adaptive mock interviews, and personalized learning roadmaps. A readiness score tracks progress over time, while a job recommender filters live Adzuna and Remotive listings and ranks them against candidate profiles using TF-IDF and skill overlap. Gemini handles structured analysis and generation with Groq as fallback, and the streaming career assistant uses Groq first.",
-  "shortDescription": "AI career platform with resume feedback, adaptive interviews, readiness tracking, and personalized job recommendations.",
+  "description": "Built a full-stack career platform with resume version comparisons, ATS feedback, learning roadmaps, and adaptive mock interviews. Users can upload a resume and job description to generate questions tailored to their experience and the role. A weighted readiness score tracks progress, while a job recommender ranks live Adzuna and Remotive listings using TF-IDF and skill overlap. The streaming career assistant retrieves relevant career context and editable saved memories, and lets users resume past conversations.",
+  "shortDescription": "AI career platform with resume-based mock interviews, personalized job matching, and a streaming assistant with editable memory.",
   "image": "https://adapalabhargavakrishna.github.io/Web-Development/Portfolio/assets/elevateai.png",
   "live": "https://elevateai-career.vercel.app",
   "code": "https://github.com/AdapalaBhargavaKrishna/ElevateAI",
